@@ -1,0 +1,1015 @@
+{
+  "source": "example_seed_v2",
+  "username": "family_default",
+  "household": {
+    "slug": "family_default",
+    "display_name": "阿福示例家庭",
+    "description": "用于展示如何在一个 JSON 文件里定义完整的家庭画像与账号映射。",
+    "timezone": "Asia/Shanghai"
+  },
+  "family_members": [
+    {
+      "member_key": "dad",
+      "user_id": "dad",
+      "name": "我",
+      "role": "father",
+      "birthday": "1988-03-12",
+      "names": {
+        "formal": "张磊",
+        "english": "Leo Zhang",
+        "nickname": "老张",
+        "preferred": "老张"
+      },
+      "life_status": {
+        "status": "alive"
+      },
+      "notes": "家庭财务负责人，擅长数据分析，喜欢把事情流程化。",
+      "preferences": {
+        "responsibilities": ["家庭预算", "投资规划", "教育规划"],
+        "tracking_habits": ["每日记账", "周度复盘", "季度目标回顾"]
+      },
+      "work": {
+        "schedule": "工作日 09:00-18:00",
+        "available_time": "晚上 19:30 之后与周末",
+        "commute_mode": "地铁"
+      },
+      "support_needs": {
+        "financial_review_day": "Sunday",
+        "prefers_summary_format": "表格 + 三条重点",
+        "decision_style": "给出数据与行动建议"
+      },
+      "accounts": [
+        {
+          "channel": "threema",
+          "channel_user_id": "EXAMPLE_THREEMA_DAD",
+          "is_primary": true,
+          "labels": {
+            "usage": "家庭群主",
+            "remarks": "所有提醒优先发这里"
+          }
+        },
+        {
+          "channel": "email",
+          "channel_user_id": "dad@example.com",
+          "labels": {
+            "usage": "每周财务报告"
+          }
+        }
+      ],
+      "chores": [
+        {"task": "每周核对账本", "frequency": "weekly"},
+        {"task": "每月整理重要文件", "frequency": "monthly"}
+      ]
+    },
+    {
+      "member_key": "mom",
+      "user_id": "mom",
+      "name": "妻子",
+      "role": "mother",
+      "birthday": "1990-07-08",
+      "names": {
+        "formal": "李芳",
+        "english": "Fiona Li",
+        "nickname": "小芳",
+        "preferred": "芳芳"
+      },
+      "life_status": {
+        "status": "alive"
+      },
+      "notes": "家庭运营官，负责日常采买与孩子健康管理，偏好结构化提醒。",
+      "preferences": {
+        "responsibilities": ["饮食营养", "家庭日程", "健康档案"],
+        "shopping_habits": ["周六上午集中采购", "关注当季食材"]
+      },
+      "health": {
+        "last_checkup": "2024-06-20",
+        "health_focus": ["睡眠质量", "肩颈放松"],
+        "stress_triggers": ["连续熬夜", "临时改计划"]
+      },
+      "support_needs": {
+        "preferred_reminder_channel": "email",
+        "reminder_examples": ["周二补充过敏药", "周六采购清单确认"],
+        "encourage_rest": true
+      },
+      "accounts": [
+        {
+          "channel": "email",
+          "channel_user_id": "mom@example.com",
+          "is_primary": true,
+          "labels": {
+            "usage": "个人收件箱",
+            "remarks": "提醒与采购清单"
+          }
+        },
+        {
+          "channel": "wechat",
+          "channel_user_id": "wechat_mom_id",
+          "labels": {
+            "usage": "紧急提醒"
+          }
+        }
+      ],
+      "chores": [
+        {"task": "每日餐食安排", "frequency": "daily"},
+        {"task": "孩子健康记录", "frequency": "weekly"}
+      ]
+    },
+    {
+      "member_key": "daughter_1",
+      "user_id": "daughter_1",
+      "name": "大女儿",
+      "role": "daughter",
+      "birthday": "2014-11-02",
+      "names": {
+        "formal": "张思琪",
+        "english": "Sophie Zhang",
+        "nickname": "琪琪",
+        "preferred": "琪琪"
+      },
+      "life_status": {
+        "status": "alive"
+      },
+      "notes": "性格外向，喜欢艺术与公开演讲，希望培养自律。",
+      "preferences": {
+        "food": ["水果", "酸奶", "意面"],
+        "activities": ["钢琴", "绘画", "演讲俱乐部"],
+        "bedtime": "20:45"
+      },
+      "education": {
+        "school": "光华小学",
+        "grade": "五年级",
+        "teacher": "陈老师",
+        "focus_subjects": ["语文阅读", "英语写作"],
+        "support_needed": "数学应用题需要分步骤讲解"
+      },
+      "communication_style": {
+        "tone": "先肯定再给建议",
+        "responds_well_to": ["乐观表达", "具体步骤"],
+        "avoid": ["直接否定"]
+      },
+      "accounts": [
+        {
+          "channel": "email",
+          "channel_user_id": "sophie@example.com",
+          "labels": {
+            "usage": "学校通知"
+          }
+        }
+      ],
+      "weekly_schedule": {
+        "Mon": "钢琴课",
+        "Wed": "演讲社团",
+        "Fri": "家庭阅读夜"
+      },
+      "chores": [
+        {"task": "整理书桌", "frequency": "daily"},
+        {"task": "周末折叠衣物", "frequency": "weekly"}
+      ]
+    },
+    {
+      "member_key": "son",
+      "user_id": "son",
+      "name": "儿子",
+      "role": "son",
+      "birthday": "2018-05-15",
+      "names": {
+        "formal": "张笑宇",
+        "english": "Lucas Zhang",
+        "nickname": "小宇",
+        "preferred": "小宇"
+      },
+      "life_status": {
+        "status": "alive"
+      },
+      "notes": "内向细腻的小朋友，喜欢动手实验，对科学故事特别感兴趣。",
+      "preferences": {
+        "food": ["清蒸鸡腿", "玉米", "苹果"],
+        "activities": ["积木", "科学实验", "桌游"],
+        "bedtime": "20:00"
+      },
+      "health": {
+        "allergies": ["花粉"],
+        "medications": ["抗过敏喷雾"],
+        "last_checkup": "2024-08-10",
+        "growth_tracking": true,
+        "trigger_alerts": ["春季外出需戴口罩", "回家先洗脸"]
+      },
+      "communication_style": {
+        "tone": "温柔慢速",
+        "responds_well_to": ["图片提示", "故事引导"],
+        "avoid": ["突然改变安排"]
+      },
+      "accounts": [],
+      "weekly_schedule": {
+        "Tue": "科学探索课",
+        "Thu": "绘本阅读俱乐部"
+      },
+      "chores": [
+        {"task": "饭后收拾餐具", "frequency": "daily", "requires_supervision": true}
+      ]
+    },
+    {
+      "member_key": "grandma",
+      "user_id": "grandma",
+      "name": "外婆",
+      "role": "grandmother",
+      "names": {
+        "formal": "李玉兰",
+        "english": "Lily Li",
+        "nickname": "外婆",
+        "preferred": "外婆"
+      },
+      "life_status": {
+        "status": "alive"
+      },
+      "notes": "周末会来家里陪伴孩子，善于和孩子聊天与分享故事。",
+      "preferences": {
+        "activities": ["家庭包饺子", "讲故事", "散步"],
+        "bedtime": "22:00"
+      },
+      "accounts": [
+        {
+          "channel": "wechat",
+          "channel_user_id": "wechat_grandma_id",
+          "labels": {
+            "usage": "家庭联系"
+          }
+        }
+      ]
+    },
+    {
+      "member_key": "grandpa_memory",
+      "user_id": "grandpa_memory",
+      "name": "爷爷",
+      "role": "grandfather",
+      "names": {
+        "formal": "张国强",
+        "english": "Guoqiang Zhang",
+        "nickname": "老爷子",
+        "preferred": "爷爷"
+      },
+      "life_status": {
+        "status": "deceased",
+        "deceased_at": "2021-04-12",
+        "age_at_passing": 72,
+        "notes": "每年清明节全家扫墓纪念，分享爷爷的诚信与勤俭故事。"
+      },
+      "legacy_notes": {
+        "family_values": ["守信", "勤俭"],
+        "traditions": "清明节一起扫墓并讲述往事",
+        "stories_to_share": ["爷爷年轻时创业帮助乡亲的经历"]
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "category": "health_tracking",
+      "metrics": [
+        {"name": "height", "unit": "cm"},
+        {"name": "weight", "unit": "kg"}
+      ],
+      "tracking_frequency": "monthly",
+      "applies_to": ["daughter_1", "son"],
+      "automation": {
+        "auto_create_growth_entry": true,
+        "remind_day": "first_sunday"
+      }
+    },
+    {
+      "category": "sleep_policy",
+      "bedtime_children": "20:30",
+      "bedtime_adults": "23:00",
+      "checkpoints": [
+        {"time": "19:45", "action": "提醒孩子开始睡前流程", "targets": ["daughter_1", "son"]},
+        {"time": "23:00", "action": "提示爸妈准备休息", "targets": ["mom", "dad"]}
+      ]
+    },
+    {
+      "category": "financial_habit",
+      "strategy": ["超过 500 元的消费需要双人确认", "先列清单再采购"],
+      "applies_to": ["mom", "dad"],
+      "automation": {
+        "prompt_before_large_purchase": 500,
+        "log_into_finance_channel": true
+      }
+    }
+  ],
+  "important_info": [
+    {
+      "content": "家门钥匙放在玄关抽屉最里面",
+      "tag": "keys_location",
+      "location": "玄关抽屉",
+      "updated": "2024-08-15"
+    },
+    {
+      "content": "家庭 Wi-Fi SSID=HomeNest，密码=SafeHome2024",
+      "tag": "wifi_password",
+      "ssid": "HomeNest",
+      "password": "SafeHome2024",
+      "security": "WPA3"
+    },
+    {
+      "content": "应急药品放在厨房旁储物柜上层",
+      "tag": "emergency_supplies",
+      "location": "储物柜上层",
+      "items": ["退烧药", "创可贴", "抗过敏喷雾", "电子体温计"]
+    },
+    {
+      "content": "重要证件在书房保险柜，密码 4653",
+      "tag": "important_documents",
+      "location": "书房保险柜",
+      "items": ["身份证", "护照", "房产证", "保险单"]
+    }
+  ],
+  "contacts": [
+    {
+      "content": "家庭医生：王敏 13800001111，星河医院",
+      "name": "王敏",
+      "type": "doctor",
+      "department": "family_medicine",
+      "hospital": "星河医院",
+      "phone": "13800001111",
+      "related_members": ["dad", "mom", "daughter_1", "son"],
+      "preferred_contact_time": "09:00-16:00"
+    },
+    {
+      "content": "大女儿班主任：刘老师 13900002222",
+      "name": "刘老师",
+      "type": "teacher",
+      "phone": "13900002222",
+      "school": "光华小学",
+      "grade": "五年级",
+      "related_members": ["daughter_1"],
+      "communication_notes": "每周二 16:00-18:00 可电话沟通"
+    },
+    {
+      "content": "儿子幼儿园老师：吴老师 13900003333",
+      "name": "吴老师",
+      "type": "teacher",
+      "phone": "13900003333",
+      "school": "育英幼儿园",
+      "class": "中班",
+      "related_members": ["son"],
+      "communication_notes": "建议通过班级群留言安排"
+    },
+    {
+      "content": "家政服务：张阿姨 13900004444，每周六 14:00 到家",
+      "name": "张阿姨",
+      "type": "domestic_helper",
+      "phone": "13900004444",
+      "services": ["清洁", "整理"],
+      "schedule": "Saturday",
+      "entry_requirements": "提前 2 小时通知，钥匙在玄关抽屉"
+    },
+    {
+      "content": "紧急联系人：外婆 13700005555",
+      "name": "外婆",
+      "type": "emergency_contact",
+      "phone": "13700005555",
+      "relationship": "maternal_grandmother",
+      "availability": "全天"
+    }
+  ],
+  "address": {
+    "city": "上海",
+    "district": "浦东新区",
+    "neighborhood": "星辰花园",
+    "nearby_facilities": {
+      "hospital": "星河医院（1.5 公里）",
+      "primary_school": "光华小学（400 米）",
+      "kindergarten": "育英幼儿园（600 米）",
+      "supermarket": "万家超市（200 米）",
+      "park": "清风公园（800 米）"
+    }
+  },
+  "expense_categories_budget": {
+    "currency": "CNY",
+    "monthly_budget_total": 11500,
+    "monthly_categories_budget": [
+      {
+        "category_name": "孝敬父母",
+        "alias": ["孝敬父母", "孝敬", "父母"],
+        "budget": -1,
+        "description": "孝敬父母专门指，我们家庭支持我们的父母的费用、包括父母的生活费、礼物费、请客费、红包费等。",
+        "exclude": [],
+        "notes": ""
+      },
+      {
+        "category_name": "周济",
+        "alias": ["周济帮助", "请客", "礼物"],
+        "budget": -1,
+        "description": "周济帮助包括但不限于周济帮助、请客、送礼、红包、红包、红包费用等, 但不包括孝敬父母。",
+        "exclude": ["孝敬父母"],
+        "notes": ""
+      },
+      {
+        "category_name": "食材",
+        "alias": ["食品"],
+        "budget": 3000,
+        "description": "食材包括但不限于蔬菜、水果、肉类、海鲜、蛋类、奶类、豆类、面食、调料等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "蔬菜",
+            "alias": ["菜"],
+            "budget": -1,
+            "description": "蔬菜包括但不限于叶菜、根菜、瓜菜、豆菜、菌菜、花菜等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "主食类",
+            "alias": ["主食"],
+            "budget": -1,
+            "description": "主食包括但不限于米饭、面条、馒头、包子、饺子、馄饨、粥等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "水果",
+            "alias": ["水果"],
+            "budget": -1,
+            "description": "水果包括但不限于苹果、香蕉、梨、葡萄、橙子、西瓜、草莓、蓝莓、樱桃、桃子等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "肉类",
+            "alias": ["肉"],
+            "budget": -1,
+            "description": "肉类指畜类、禽类、水产等动物的肉，包括但不限于猪肉、牛肉、羊肉、鸡肉、鸭肉、鸽子肉、鱼、虾、海鲜等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "蛋类",
+            "alias": ["蛋"],
+            "budget": -1,
+            "description": "蛋类包括但不限于鸡蛋、鸭蛋、鹅蛋、鹌鹑蛋、鸽子蛋等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "奶类",
+            "alias": ["奶"],
+            "budget": -1,
+            "description": "奶类包括但不限于牛奶、羊奶、马奶、骆驼奶等，也包括奶粉、酸奶等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "干货",
+            "alias": ["干货"],
+            "budget": -1,
+            "description": "干货包括但不限于木耳、香菇、干贝、干虾、干鱼、干菜等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "调料",
+            "alias": ["调料"],
+            "budget": -1,
+            "description": "调料包括但不限于食用油、盐、糖、酱油、醋、料酒、味精、鸡精、花椒、八角、桂皮、香叶等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "其他",
+            "alias": ["其他"],
+            "budget": -1,
+            "description": "其他属于食材的，但不在任何食材的sub_category中的数据。",
+            "notes": ""
+          }
+        ]
+
+
+
+      },
+      {
+        "category_name": "住房",
+        "alias": ["住房"],
+        "budget": 5500,
+        "description": "住房包括但不限于房租、买房、住房贷款、物业费、水电燃气、卫生费、维修费、装修费等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "房租",
+            "alias": ["房租"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "住房贷款",
+            "alias": ["住房贷款"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "物业费",
+            "alias": ["物业费"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "卫生费",
+            "alias": ["卫生费"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "水费",
+            "alias": ["水费"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "电费",
+            "alias": ["电费"],
+            "budget": -1,
+            "description": "",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "燃气费",
+            "alias": ["燃气", "天然气", "煤气"],
+            "budget": -1,
+            "description": "燃气费包括但不限于天然气、煤气等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "其他",
+            "alias": ["其他"],
+            "budget": -1,
+            "description": "其他属于住房的，但不在任何住房的sub_category中的数据。",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "category_name": "交通",
+        "alias": ["出行","通勤"],
+        "budget": 700,
+        "description": "交通包括但不限于公交、地铁、打车、买车、汽车贷款、汽车保险、加油费、停车费、过路费、高速费、火车票、机票、船票、出租车费、汽车保养维修等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "买车",
+            "alias": ["买车"],
+            "budget": -1,
+            "description": "买车包括但不限于买车、买车卡、买车充值、买车优惠、买车补贴等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "汽车贷款",
+            "alias": ["车贷"],
+            "budget": -1,
+            "description": "汽车贷款包括但不限于汽车贷款、汽车贷款卡、汽车贷款充值、汽车贷款优惠、汽车贷款补贴等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "公交地铁",
+            "alias": ["公交","地铁"],
+            "budget": -1,
+            "description": "公交地铁包括但不限于公交卡、公交票、公交充值、地铁卡、地铁票、地铁充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "打车",
+            "alias": ["打车"],
+            "budget": -1,
+            "description": "打车包括但不限于打车、出租车、网约车、顺风车、专车、代驾等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "加油",
+            "alias": ["加油费", "汽油费", "油费"],
+            "budget": -1,
+            "description": "加油费包括但不限于加油、加油卡、加油充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "停车",
+            "alias": ["停车费"],
+            "budget": -1,
+            "description": "停车费包括但不限于停车、停车卡、停车充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "高速",
+            "alias": ["高速费", "过路费"],
+            "budget": -1,
+            "description": "高速费包括但不限于高速费、高速费卡、高速费充值、过路费、过路费卡、过路费充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "汽车保险",
+            "alias": ["汽车保险"],
+            "budget": -1,
+            "description": "汽车保险包括但不限于汽车保险、汽车保险卡、汽车保险充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "汽车保养维修",
+            "alias": ["汽车保养", "汽车维修"],
+            "budget": -1,
+            "description": "汽车保养维修包括但不限于汽车保养、汽车维修、汽车保养卡、汽车维修卡、汽车保养充值、汽车维修充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "充电",
+            "alias": ["充电费", "电费"],
+            "budget": -1,
+            "description": "充电费包括但不限于汽车充电、充电卡、充电充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "其他",
+            "alias": ["其他"],
+            "budget": -1,
+            "description": "其他属于交通的，但不在任何交通的sub_category中的数据。",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "category_name": "医疗保健",
+        "alias": ["医疗","看病","医院","诊所","保健", "调养","养生"],
+        "budget": 1200,
+        "description": "医疗保健包括但不限于就医、药品、体检、疫苗、医疗器械等、在线问诊、保健品、保健服务等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "就医",
+            "alias": ["就医"],
+            "budget": -1,
+            "description": "就医包括但不限于就医、挂号、看病、诊所、医院、医生、护士、药房、化验、检查、治疗、手术、住院、出院等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "药品",
+            "alias": ["药品", "药","买药","配药"],
+            "budget": -1,
+            "description": "药品包括但不限于药品、药品卡、线上买药等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "体检",
+            "alias": ["体检"],
+            "budget": -1,
+            "description": "体检包括但不限于体检、体检卡、体检充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "疫苗",
+            "alias": ["疫苗"],
+            "budget": -1,
+            "description": "疫苗包括但不限于疫苗、疫苗卡、疫苗充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "在线问诊",
+            "alias": ["在线问诊"],
+            "budget": -1,
+            "description": "在线问诊包括但不限于在线问诊、在线问诊卡、在线问诊充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "医疗器械",
+            "alias": ["医疗器械"],
+            "budget": -1,
+            "description": "医疗器械包括但不限于医疗器械、医疗器械卡、医疗器械充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "保健品",
+            "alias": ["保健品"],
+            "budget": -1,
+            "description": "保健品包括但不限于保健品、保健品卡、保健品充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "保健服务",
+            "alias": ["保健服务"],
+            "budget": -1,
+            "description": "保健服务包括但不限于保健服务、保健服务卡、保健服务充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "其他",
+            "alias": ["其他"],
+            "budget": -1,
+            "description": "其他属于医疗保健的，但不在任何医疗保健的sub_category中的数据。",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "category_name": "HomeSchooling",
+        "alias": ["HomeSchooling", " homeschooling", " homeschool", "家庭教育", "在家教育"],
+        "budget": 1000,
+        "description": "HomeSchooling包括家庭教育的所有花费，包括但不限于教材、参考书、教育服务、教育产品、教育工具等。",
+        "notes": ""
+      },
+      {
+        "category_name": "书",
+        "alias": ["书籍", "买书"],
+        "budget": 1000,
+        "description": "书籍包括但不限于书籍、杂志、报纸、漫画、小说、教材、参考书、字典、词典等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "大人用书",
+            "alias": ["大人用书"],
+            "budget": -1,
+            "description": "大人用书指大人购买的书籍等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "孩童用书",
+            "alias": ["孩童用书"],
+            "budget": -1,
+            "description": "小孩用书不包括homeschooling上学的书籍材料，包括但不限于绘本、故事书、科普书、教材、参考书、字典、词典等孩子课外使用的书籍等。",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "category_name": "少儿培训",
+        "alias": ["少儿培训", "培训班", "补习"],
+        "budget": 1000,
+        "description": "少儿培训包括但不限于钢琴课、轮滑课、游泳课、篮球课、足球课、英文、语文课等等孩子培训的课。",
+        "notes": ""
+      },
+      {
+        "category_name": "大人学习",
+        "alias": ["大人学习", "培训班", "职业培训"],
+        "budget": -1,
+        "description": "大人学习包括但不限于网课、在线学习、兴趣培养、机能培训、职业培训、证书费用、考试费用等大人自己提升自己的课程。",
+        "notes": ""
+      },
+      {
+        "category_name": "软件订阅",
+        "alias": ["软件订阅", "软件", "订阅"],
+        "budget": -1,
+        "description": "软件订阅包括但不限于软件订阅、软件、在线应用、订阅、软件费用、软件充值等。",
+        "notes": ""
+      },
+      
+      {
+        "category_name": "保险",
+        "alias": ["保险"],
+        "budget": 1000,
+        "description": "保险包括但不限于意外险、医疗险、重疾险、养老险、教育险、投资险等。",
+        "notes": ""
+      },
+      {
+        "category_name": "外出就餐",
+        "alias": ["外出就餐", "下馆子", "外卖"],
+        "budget": 1000,
+        "description": "外出就餐包括但不限于外出就餐、外卖、餐厅、小吃、快餐、自助餐、茶餐厅、咖啡厅、夜市等。",
+        "notes": "",
+        "sub_categories": [
+          {
+            "sub_category_name": "外卖",
+            "alias": ["外卖"],
+            "budget": -1,
+            "description": "外卖包括但不限于外卖、外卖卡、外卖充值等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "堂食",
+            "alias": ["下馆子"],
+            "budget": -1,
+            "description": "餐厅包括但不限于餐厅、路边小吃、夜市等。",
+            "notes": ""
+          },
+          {
+            "sub_category_name": "其他",
+            "alias": ["其他"],
+            "budget": -1,
+            "description": "其他属于外出就餐的，但不在任何外出就餐的sub_category中的数据。",
+            "notes": ""
+          }
+        ]
+      },
+      {
+        "category_name": "零食",
+        "alias": ["零食"],
+        "budget": 1000,
+        "description": "零食包括但不限于饼干、薯片、糖果、饮料、冰淇淋、蛋糕、巧克力、坚果、水果干等零食。",
+        "notes": ""
+      },
+      {
+        "category_name": "家具",
+        "alias": ["家具", "买家具"],
+        "budget": 1000,
+        "description": "家具包括但不限于所有家具用品等。",
+        "notes": ""
+      },
+      {
+        "category_name": "家电",
+        "alias": ["电器"],
+        "budget": 1000,
+        "description": "家电包括但不限于电视、冰箱、洗衣机、空调、热水器、厨房电器等家用电器的购买、维修、保养、配件购买等。",
+        "notes": ""
+      },
+      {
+        "category_name": "3C用品",
+        "alias": ["3C", "买3C用品"],
+        "budget": 1000,
+        "description": "3C用品包括但不限于手机、电脑、平板、耳机、音箱、智能手表、智能手环等3C产品的购买、维修、保养、配件购买等。",
+        "notes": ""
+      },
+      {
+        "category_name": "衣服",
+        "alias": ["衣服", "买衣服"],
+        "budget": 1000,
+        "description": "衣服包括但不限于衣服、裤子、鞋子、包包、配饰等的购买、保养、干洗、裁缝、配件购买等。",
+        "notes": ""
+      },
+      {
+        "category_name": "咖啡茶饮",
+        "alias": ["咖啡", "茶", "饮"],
+        "budget": 1000,
+        "description": "咖啡茶饮包括但不限于咖啡、茶、饮品、茶具等。",
+        "notes": ""
+      },
+      {
+        "category_name": "宠物",
+        "alias": ["宠物"],
+        "budget": 1000,
+        "description": "宠物包括但不限于狗猫兔鱼等宠物的食品、用品、医疗、寄养等。",
+        "notes": ""
+      },
+      {
+        "category_name": "花草园艺",
+        "alias": ["花草", "园艺"],
+        "budget": 1000,
+        "description": "花草园艺包括但不限于花草、园艺用品、园艺服务、园艺工具等。",
+        "notes": ""
+      },
+      {
+        "category_name": "日用品",
+        "alias": ["日用品", "买日用品"],
+        "budget": 1000,
+        "description": "日用品包括但不限于洗护用品、清洁用品、纸巾、垃圾袋等家庭日常用品杂项。",
+        "notes": ""
+      },
+      {
+        "category_name": "孩子用品",
+        "alias": ["孩子用品", "买孩子用品"],
+        "budget": 1000,
+        "description": "孩子用品值孩子专用的用品，包括玩具、手工绘画材料、尿不湿，孩子专用的食物如配方奶粉、辅食等，也包括给孩子的礼物和红包等。",
+        "exclude": ["书", "HomeSchooling"],
+        "notes": ""
+      },
+      {
+        "category_name": "宽带话费",
+        "alias": ["宽带话费", "宽带", "话费", "手机费"],
+        "budget": 1000,
+        "description": "宽带话费包括但不限于手机话费、家庭电话费、家庭宽带费等。",
+        "notes": ""
+      },
+      {
+        "category_name": "旅行",
+        "alias": ["旅行", "旅游"],
+        "budget": 1000,
+        "description": "旅行只在外地(至少住一夜)期间的一切花费，包括交通费、住宿费、门票费、餐饮费、购物费、娱乐费等。",
+        "notes": ""
+      },
+      {
+        "category_name": "兴趣娱乐",
+        "alias": ["兴趣娱乐", "娱乐活动"],
+        "budget": 1000,
+        "description": "兴趣娱乐包括但不限于游乐场、兴趣爱好、游戏、棋牌、桌游等。",
+        "notes": ""
+      },
+      {
+        "category_name": "其他",
+        "alias": ["其他"],
+        "budget": -1,
+        "description": "其他，不属于任何其他类别的花费。"
+      }
+    ]
+    
+  },
+  "routines": [
+    {
+      "type": "daily",
+      "name": "晨起流程",
+      "time": "07:00",
+      "description": "孩子起床、洗漱、早餐",
+      "participants": ["daughter_1", "son"],
+      "ai_actions": [
+        {"time_offset": "-10m", "message": "提醒准备早餐与牛奶", "channel": "threema", "target_member_keys": ["mom"]},
+        {"time_offset": "0m", "message": "播放晨起歌单", "channel": "home_speaker"}
+      ]
+    },
+    {
+      "type": "daily",
+      "name": "晚间流程",
+      "time": "19:30",
+      "description": "晚餐后整理、洗澡、睡前故事",
+      "participants": ["全家"],
+      "ai_actions": [
+        {"time_offset": "0m", "message": "提醒儿子洗澡并准备睡衣", "target_member_keys": ["son"]},
+        {"time_offset": "+30m", "message": "选择睡前故事主题：探险或动物？", "target_member_keys": ["daughter_1", "son"]}
+      ]
+    },
+    {
+      "type": "weekly",
+      "name": "周末采购",
+      "day": "Saturday",
+      "time": "09:00",
+      "description": "补充家庭食材和日用品",
+      "responsible": "mom",
+      "ai_actions": [
+        {"time_offset": "-1d", "message": "汇总结存与缺货清单", "channel": "email", "target_member_keys": ["mom", "dad"]},
+        {"time_offset": "-1h", "message": "查看天气与交通状况", "channel": "threema", "target_member_keys": ["mom"]}
+      ]
+    },
+    {
+      "type": "monthly",
+      "name": "成长记录",
+      "description": "更新孩子身高体重与学习亮点",
+      "participants": ["daughter_1", "son"],
+      "ai_actions": [
+        {"time_offset": "0m", "message": "上传成长数据并生成趋势图", "channel": "threema", "target_member_keys": ["dad"]}
+      ]
+    }
+  ],
+  "seasonal_playbook": [
+    {
+      "season": "spring",
+      "focus": ["花粉过敏防护", "春季感冒预防"],
+      "ai_reminders": [
+        {"trigger": "pollen_index_high", "message": "提醒小宇戴口罩，回家立即洗脸换衣"},
+        {"trigger": "weekend", "message": "建议安排一次户外踏青并携带过敏药"}
+      ]
+    },
+    {
+      "season": "summer",
+      "focus": ["防晒", "补水", "暑期活动"],
+      "ai_reminders": [
+        {"trigger": "temperature_above_32", "message": "准备防晒霜与遮阳帽"},
+        {"trigger": "school_holiday_start", "message": "推荐亲子夏令营活动"}
+      ]
+    },
+    {
+      "season": "autumn",
+      "focus": ["开学调整", "保湿保暖"],
+      "ai_reminders": [
+        {"trigger": "school_start", "message": "检查学习用品并设定学习计划"},
+        {"trigger": "humidity_below_40", "message": "提醒开启加湿器"}
+      ]
+    },
+    {
+      "season": "winter",
+      "focus": ["流感预防", "春节筹备"],
+      "ai_reminders": [
+        {"trigger": "flu_alert", "message": "安排全家流感疫苗咨询"},
+        {"trigger": "lunar_new_year_minus_14", "message": "生成春节采购与礼物清单"}
+      ]
+    }
+  ],
+  "growth_milestones": {
+    "daughter_1": {
+      "academic": ["英语阅读达到六年级水平", "完成演讲稿独立创作"],
+      "social": ["主动分享观点", "组织班级活动"],
+      "physical": ["保持运动习惯", "身高增长在健康区间内"]
+    },
+    "son": {
+      "development": ["表达完整句子", "主动与同伴合作完成任务"],
+      "health": ["春季不过敏", "睡眠稳定 10 小时"],
+      "emotion": ["愿意表达情绪", "愿意尝试新活动"]
+    }
+  },
+  "family_goals": {
+    "short_term": ["打造固定亲子阅读时间", "完善健康餐计划", "每月至少一次家庭出游"],
+    "long_term": ["孩子们身心健康成长", "提前储备教育基金", "保持家庭温暖沟通文化"]
+  },
+  "ai_playbook": [
+    {
+      "scenario": "家庭预算超支",
+      "action": "生成本月超出项对比表，并建议三条节省措施",
+      "notify": ["dad", "mom"],
+      "data_sources": ["memories:expense", "budget.monthly_categories"],
+      "preferred_tone": "客观、可执行"
+    },
+    {
+      "scenario": "孩子缺课或请假",
+      "checklist": ["确认原因", "通知老师", "安排补课或复习计划"],
+      "related_members": ["daughter_1", "son"],
+      "preferred_tone": "先共情后行动"
+    },
+    {
+      "scenario": "节假日前 7 天",
+      "action": "生成节日活动建议、采购清单、提醒家人任务",
+      "target": "household",
+      "preferred_output": "清单 + 提示语"
+    }
+  ],
+  "metadata": {
+    "data_sensitivity": "包含示例隐私字段，请在私有文件中替换为真实信息并勿提交版本库",
+    "last_updated": "2024-09-24",
+    "update_frequency": "家庭结构或偏好发生变化时更新",
+    "ai_usage": "阿福会据此识别成员身份、账号映射、生活偏好与自动化策略"
+  }
+}
